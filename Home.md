@@ -17,7 +17,7 @@ Heading 1 text here.
 
 <div align="left">
      <a href="https://www.youtube.com/watch?v=Ohjt9KeMq9I&t=2s">
-          <img src="https://github.com/radhikasharmagit/myfirstrepository/blob/main/gratitude-tamara-phillips.jpg">
+          <img src="https://img.youtube.com/vi/Ohjt9KeMq9I&t=2s/o.jpg" style="width:100%;">
      </a>
 
 </div>

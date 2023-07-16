@@ -1,5 +1,5 @@
 # Table of Contents
-1. [My Topic Title](#Heading-1)
+1. [My Topic Title](#Heading-2)
 2. [My topic subtitle](#My-Topic-subtitle)
 
 # Heading 1
@@ -13,10 +13,9 @@ Heading 1 text here.
 
 ![image](https://github.com/radhikasharmagit/myfirstrepository/blob/main/books_and_flowervase.jpeg)
 
-## Heading 2 
+## Heading 2
 
 ### Heading 3
-
 Welcome to the myfirstrepository wiki!
 
 [radhika.er.sharma@gmail.com](mailto:radhika.er.sharma@gmail.com)

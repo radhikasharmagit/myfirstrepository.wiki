@@ -16,8 +16,8 @@ Heading 1 text here.
 ## Heading 2
 
 <div align="left">
-     <a href="https://www.youtube.com/watch?v=Ohjt9KeMq9I&t=2s">
-          <img src="https://img.youtube.com/vi/Ohjt9KeMq9I&t=2s/o.jpg" style="width:100%;">
+     <a href="https://www.youtube.com/watch?v=Ohjt9KeMq9I">
+          <img src="https://img.youtube.com/vi/Ohjt9KeMq9I/0.jpg" style="width:100%;">
      </a>
 
 </div>
